@@ -10,7 +10,7 @@ A guide on web development by [@silly.fukukitaru](https://www.instagram.com/sill
 ### Initial Notes
 
 - **No AI will be used or required for this entire series. Fuck AI.**
-- There **will** be oversimplifications. This is meant to be a beginner’s guide. As this guide progresses, added complexity might mean some of the oversimplified stuff is explained in more detail.
+- There **will** be oversimplifications. This is meant to be a beginner’s guide. As this guide progresses, added complexity might mean some of the oversimplified stuff is explained in more detail later on.
 - These presentations will be available as read-only in case you want to check back on them. I also intend to make all the code public and free for everyone to use (as long as you follow the conditions on the license).
 - And lastly, **be creative**! Websites can be beautiful, and I will be providing resources along the way to help your creativity. My hope is that, if you want to go more in depth, you not only copy the content I will be sharing, but also will be expanding on it and making it your own. Of course, you can also research and learn on your own and I want to encourage that, too.
 
